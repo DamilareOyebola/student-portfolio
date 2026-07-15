@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Planner — Oyebola Damilare Abraham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="index.html">Damilare Oyebola <span>CS · PORTFOLIO</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">Menu ▾</button>
+  </div>
+  <nav class="container" aria-label="Primary">
+    <ul class="tabs" id="primaryNav">
+      <li><a href="index.html">01 · Home</a></li>
+      <li><a href="about.html">02 · About Me</a></li>
+      <li><a href="projects.html">03 · Projects</a></li>
+      <li><a href="planner.html" aria-current="page">04 · Planner</a></li>
+      <li><a href="contact.html">05 · Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem">
+    <p class="eyebrow">File 04</p>
+    <h1>Academic Planner</h1>
+    <p style="max-width:60ch; color:var(--ink-soft)">
+      Add coursework, deadlines, and to-dos below. Mark items complete when
+      you're done, or delete them entirely. Everything is saved to this
+      browser so your list is still here next time you visit.
+    </p>
+  </section>
+
+  <section class="container">
+    <div class="card card-pad reveal">
+      <form id="task-form" class="planner-form" novalidate>
+        <div class="field">
+          <label for="task-name">Task</label>
+          <input type="text" id="task-name" name="task-name" placeholder="e.g. Finish COS 106 lab report" required minlength="2">
+        </div>
+        <div class="field">
+          <label for="task-due">Due date</label>
+          <input type="date" id="task-due" name="task-due">
+        </div>
+        <div class="field">
+          <label for="task-priority">Priority</label>
+          <select id="task-priority" name="task-priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+          </select>
+        </div>
+        <div class="field">
+          <button type="submit" class="btn btn-primary" style="width:100%">+ Add task</button>
+        </div>
+      </form>
+      <p class="error-msg" id="task-error" role="alert"></p>
+    </div>
+
+    <div id="task-table">
+      <table class="ledger-table" id="ledger" hidden>
+        <caption>Task register</caption>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="task-list"></tbody>
+      </table>
+      <p class="empty-state" id="empty-state">No tasks filed yet — add your first one above.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2026 Oyebola Damilare Abraham</span>
+    <span><a href="contact.html">Get in touch →</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/planner.js"></script>
+</body>
+</html>

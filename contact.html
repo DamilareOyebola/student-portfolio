@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Oyebola Damilare Abraham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="index.html">Damilare Oyebola <span>CS · PORTFOLIO</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">Menu ▾</button>
+  </div>
+  <nav class="container" aria-label="Primary">
+    <ul class="tabs" id="primaryNav">
+      <li><a href="index.html">01 · Home</a></li>
+      <li><a href="about.html">02 · About Me</a></li>
+      <li><a href="projects.html">03 · Projects</a></li>
+      <li><a href="planner.html">04 · Planner</a></li>
+      <li><a href="contact.html" aria-current="page">05 · Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem">
+    <p class="eyebrow">File 05</p>
+    <h1>Contact</h1>
+    <p style="max-width:60ch; color:var(--ink-soft)">
+      Have a question, an opportunity, or feedback on a project? Send a message
+      below, every field is checked before it's marked as filled.
+    </p>
+  </section>
+
+  <section class="container contact-grid">
+    <div class="card card-pad reveal">
+      <form id="contact-form" novalidate>
+        <div class="field" style="margin-bottom:1rem">
+          <label for="c-name">Name</label>
+          <input type="text" id="c-name" name="name" autocomplete="name">
+          <p class="error-msg" id="err-name"></p>
+        </div>
+        <div class="field" style="margin-bottom:1rem">
+          <label for="c-email">Email address</label>
+          <input type="text" id="c-email" name="email" autocomplete="email">
+          <p class="error-msg" id="err-email"></p>
+        </div>
+        <div class="field" style="margin-bottom:1rem">
+          <label for="c-phone">Phone number</label>
+          <input type="text" id="c-phone" name="phone" autocomplete="tel" placeholder="Digits only, e.g. 08012345678">
+          <p class="error-msg" id="err-phone"></p>
+        </div>
+        <div class="field" style="margin-bottom:1rem">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" rows="5"></textarea>
+          <p class="error-msg" id="err-message"></p>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+      <p style="font-size:0.75rem; color:var(--ink-soft); margin-top:0.8rem">
+        Messages sent from this form go straight to <strong>d.oyebola1963@miva.edu.ng</strong>.
+      </p>
+    </div>
+
+    <div>
+      <h2 style="font-size:1.2rem">Other ways to reach me</h2>
+      <table class="ledger-table">
+        <caption>Contact record</caption>
+        <tbody>
+          <tr><th scope="row">Email</th><td><a href="mailto:d.oyebola1963@miva.edu.ng">d.oyebola1963@miva.edu.ng</a></td></tr>
+          <tr><th scope="row">Phone</th><td>+234 902 345 5894</td></tr>
+          <tr><th scope="row">Address</th><td>Palmgrove, Lagos</td></tr>
+          <tr><th scope="row">GitHub</th><td><a href="https://github.com/DamilareOyebola" target="_blank" rel="noopener">github.com/DamilareOyebola</a></td></tr>
+          <tr><th scope="row">LinkedIn</th><td><a href="https://www.linkedin.com/in/oyebola-damilare-288270243" target="_blank" rel="noopener">linkedin.com/in/oyebola-damilare</a></td></tr>
+          <tr><th scope="row">Twitter / X</th><td><a href="https://x.com/dareoye19" target="_blank" rel="noopener">@dareoye19</a></td></tr>
+          <tr><th scope="row">Instagram</th><td><a href="https://www.instagram.com/official_dareoye" target="_blank" rel="noopener">@official_dareoye</a></td></tr>
+        </tbody>
+      </table>
+
+      <h2 style="font-size:1.2rem; margin-top:2rem">A short intro</h2>
+      <div class="media-block">
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+          Your browser does not support embedded audio.
+        </audio>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2026 Oyebola Damilare Abraham</span>
+    <span><a href="mailto:d.oyebola1963@miva.edu.ng">Email me →</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

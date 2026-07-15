@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Oyebola Damilare Abraham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="index.html">Damilare Oyebola <span>CS · PORTFOLIO</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">Menu ▾</button>
+  </div>
+  <nav class="container" aria-label="Primary">
+    <ul class="tabs" id="primaryNav">
+      <li><a href="index.html">01 · Home</a></li>
+      <li><a href="about.html">02 · About Me</a></li>
+      <li><a href="projects.html" aria-current="page">03 · Projects</a></li>
+      <li><a href="planner.html">04 · Planner</a></li>
+      <li><a href="contact.html">05 · Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem">
+    <p class="eyebrow">File 03</p>
+    <h1>Projects</h1>
+    <p style="max-width:60ch; color:var(--ink-soft)">
+      Three things I've built; My personal portfolio site, and two data
+      analysis projects that show how I turn raw numbers into decisions.
+    </p>
+  </section>
+
+  <section class="container">
+    <div class="grid-3">
+
+      <!-- Project 1: Website portfolio -->
+      <article class="card project-card reveal">
+        <figure style="margin:0">
+          <div class="project-thumb">
+          <img src="assets/website_dashboard.png" alt="My website homepage screenshot">
+        </div>
+          <figcaption class="card-pad" style="padding-top:1.1rem">
+            <h3 style="font-size:1.05rem; margin-bottom:0.3rem">OyeTech Studios Portfolio</h3>
+            <p style="font-size:0.9rem; color:var(--ink-soft)">
+              My personal portfolio site under the OyeTech Studios brand, a
+              responsive site built with HTML and CSS showcasing my
+              background, skills, and contact details.
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span>
+            </div>
+            <a href="https://dareoye19.github.io/OyeTech-Porfolio/" target="_blank" rel="noopener">View live site →</a>
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Project 2: Data analyst project (real work) -->
+      <article class="card project-card reveal">
+        <figure style="margin:0">
+          <div class="project-thumb">
+          <img src="assets/dashboard-mockup.svg" alt="Customer analytics dashboard mockup showing KPI cards, a monthly revenue bar chart, and a traffic-sources donut chart">
+        </div>
+          <figcaption class="card-pad" style="padding-top:1.1rem">
+            <h3 style="font-size:1.05rem; margin-bottom:0.3rem">Sales Dashboard</h3>
+            <p style="font-size:0.9rem; color:var(--ink-soft)">
+              An interactive dashboard for analyzing sales and performance metrics, 
+              built to turn raw spreadsheet data into clear, actionable charts for decision-making.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Sales Analysis</span>
+            </div>
+          <a class="project-link" href="https://drive.google.com/drive/folders/1agxQtsuzjFzVX9vHaz5c1Rqh78kzywFi?usp=sharing" target="_blank" rel="noopener">View project ↗</a>
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Project 3: Generated data analyst dashboard-only demo -->
+      <article class="card project-card reveal">
+        <figure style="margin:0">
+          <div class="project-thumb">
+          <img src="assets/dashboard-mockup.svg" alt="Customer analytics dashboard mockup showing KPI cards, a monthly revenue bar chart, and a traffic-sources donut chart">
+        </div>
+          <figcaption class="card-pad" style="padding-top:1.1rem">
+            <h3 style="font-size:1.05rem; margin-bottom:0.3rem">Sales &amp; Performance Dashboard</h3>
+            <p style="font-size:0.9rem; color:var(--ink-soft)">
+              A live, interactive dashboard-only demo — revenue trends,
+              category split, and regional performance, filterable by region,
+              built with JavaScript and Chart.js.
+            </p>
+            <div class="tag-row">
+              <span class="tag">JavaScript</span><span class="tag">Chart.js</span><span class="tag">Dashboards</span>
+            </div>
+            <a href="dashboard.html">View live dashboard →</a>
+          </figcaption>
+        </figure>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2026 Oyebola Damilare Abraham</span>
+    <span><a href="contact.html">Get in touch →</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

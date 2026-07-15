@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oyebola Damilare Abraham — Student Portfolio</title>
+<meta name="description" content="Academic portfolio and student management site for Oyebola Damilare Abraham, Computer Science student, frontend developer and data analyst.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="index.html">Damilare Oyebola <span>CS · PORTFOLIO</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">Menu ▾</button>
+  </div>
+  <nav class="container" aria-label="Primary">
+    <ul class="tabs" id="primaryNav">
+      <li><a href="index.html" aria-current="page">01 · Home</a></li>
+      <li><a href="about.html">02 · About Me</a></li>
+      <li><a href="projects.html">03 · Projects</a></li>
+      <li><a href="planner.html">04 · Planner</a></li>
+      <li><a href="contact.html">05 · Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="container">
+      <div>
+        <p class="eyebrow" style="color:var(--gold)"><b>Welcome to my academic file </b></p>
+        <h1>Hi, I'm Oyebola Damilare Abraham.</h1>
+        <p class="role">100L Computer Science · Miva Open University · Frontend Developer &amp; Data Analyst</p>
+        <p class="bio">
+          I am a Computer Science student at Miva Open University with a strong passion for technology, 
+          data, and software development. I am building my career as a Data Analyst, 
+          with the goal of transforming data into meaningful insights that support informed decision-making. 
+          I also aspire to become a Software Developer, developing innovative, user-focused 
+          solutions that solve real-world problems.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">View my projects</a>
+          <a class="btn btn-outline" href="about.html">Read my bio</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="assets/damilare-photo-red.jpeg" alt="Portrait of Oyebola Damilare Abraham" class="avatar-frame">
+      </div>
+    </div>
+  </section>
+
+  <section class="ledger-strip">
+    <div class="container">
+      <div class="ledger-item">
+        <span class="num">85%</span>
+        <span class="label">Lift in data-driven decisions (Power BI)</span>
+      </div>
+      <div class="ledger-item">
+        <span class="num">99%</span>
+        <span class="label">Data entry accuracy at Miva LMS</span>
+      </div>
+      <div class="ledger-item">
+        <span class="num">55%</span>
+        <span class="label">Engagement lift on a frontend build</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="section-head">
+      <p class="eyebrow">A quick brief</p>
+      <h2>What's filed on this site</h2>
+      <p>Every page below is a section of my student record — browse my background,
+      the projects I've built, and an academic planner I actually use to track my
+      own coursework.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card card-pad reveal">
+        <h3 style="font-size:1.1rem">About Me</h3>
+        <p style="color:var(--ink-soft); font-size:0.92rem">Education, aspirations, skills, and hobbies.</p>
+        <a href="about.html">Open file →</a>
+      </div>
+      <div class="card card-pad reveal">
+        <h3 style="font-size:1.1rem">Projects</h3>
+        <p style="color:var(--ink-soft); font-size:0.92rem">Three builds from coursework and self-study.</p>
+        <a href="projects.html">Open file →</a>
+      </div>
+      <div class="card card-pad reveal">
+        <h3 style="font-size:1.1rem">Academic Planner</h3>
+        <p style="color:var(--ink-soft); font-size:0.92rem">Add, complete, and delete tasks — live and interactive.</p>
+        <a href="planner.html">Open file →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="section-head">
+      <p class="eyebrow">Campus tour</p>
+      <h2>A short clip of Miva Lagos Centre</h2>
+    </div>
+    <div class="media-block reveal">
+      <video controls width="100%" height="200px" preload="metadata">
+        <source src="assets/Miva_Lagos_Center_Video.mp4" type="video/mp4">
+        Your browser does not support embedded video.
+      </video>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2026 Oyebola Damilare Abraham</span>
+    <span><a href="contact.html">Get in touch →</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
